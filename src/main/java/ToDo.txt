@@ -24,6 +24,9 @@ start making an method for stamina that will mark down out 1 for length of stami
 Assign a player and tile to a character and work on positioning based off character position.
 
 
+implement diagonal moving that's speed is based off of ((speed + agility)/2) so the user can move in diagonals.
 
+
+also to find out which direction to jump so a string that get the last direction then use that on the jumps to figure it out
 
 
