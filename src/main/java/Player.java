@@ -470,4 +470,28 @@ class Player {
     this.stats.replace("speed", number);
   }
 
+  public int getAgility() {
+    return this.stats.get("agility");
+  }
+
+  public void setAgility(int number) {
+    this.stats.replace("agility", number);
+  }
+
+  public int getJumping() {
+    return this.stats.get("jumping");
+  }
+
+  public void setJumping(int number) {
+    this.stats.replace("jumping", number);
+  }
+
+  public int getStamina() {
+    return this.stats.get("stamina");
+  }
+
+  public void setStamina(int number) {
+    this.stats.replace("stamina", number);
+  }
+
 }
