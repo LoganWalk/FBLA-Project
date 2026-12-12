@@ -18,6 +18,10 @@ public class Curve {
      * representing the line
      * 
      * y = y0 + x * tan(theta) - (g * x^2) / (2 * v0^2 * cos(theta)^2)
+     * (highest point of the trajectory) = (height of the player) + (distance
+     * bewteen player and mouse) * (gravity * (distance bewteen player and mouse)^2)
+     * / (2 * (intial velocity based off the players throw power)^2 * cos(launch
+     * angle)^2)
      * 
      * y = Vertical height (the height of the object at distance x)
      * y0 = Initial height (starting height off the ground; use 0 if starting on
@@ -33,6 +37,8 @@ public class Curve {
      * Use this to find launch angle if you know the initial velocity and the
      * desired range.
      * theta = 0.5 * asin((g * R) / v0^2)
+     * (angle the player throws it at) = 0.5 * asin(((gravity * (distance bewteen
+     * player and mouse)) / (intial velocity based off the players throw power)^2))
      * 
      * 
      * Variables Spelled Out
