@@ -1,32 +1,66 @@
-Work on free agents and seqsuqinc after draft and ranking and listing free agents
-
-Work on structring and coloring the draft with colored background formatted strings and string builder
 
 
-
-Next thing to do is make blocking and tackling, then work on main menu and bracket
-
-
-use thread.sleep with speed.
-
-make sure there are 11 red players on the feild
-
-use the thread.speed invidulauy for each movment like where it says new Row += 1;
-
-add a delay above snd below, this will help acount for agility.
-
-make a method to calculate agility and use the same logic as you did for speed
-make a method for jumping.
-start making an method for stamina that will mark down out 1 for length of stamina and then can it can rengerate, also use the same logic as speed and amke it to where it slows you down not just stops you.
+*Assign a player and tile to a character and work on positioning based off character position.
 
 
---Important-- First Priority 
-Assign a player and tile to a character and work on positioning based off character position.
 
 
-implement diagonal moving that's speed is based off of ((speed + agility)/2) so the user can move in diagonals. Change movement keys to numpad and implement diagonal movement with it. it would read as '#' not just # 
+
+*Have chatgpt help you assign every character to a tile and player becuase you hav ethe players but it is hard to find the tile in which that player should go.
+make code that finds the first priority player for postons that only have one player on the feild.
 
 
-also to find out which direction to jump so a string that get the last direction then use that on the jumps to figure it out
+
+
+*Implement mouser trakving for throwing and ball pick up and indication.
+
+*Next thing to do is make blocking and tackling, then work on main menu and bracket.
+
+*Work on free agents and seqsuqinc after draft and ranking and listing free agents
+
+*Work on structring and coloring the draft with colored background formatted strings and string builder
+
+*now make it to where it actually picks the ball up
+*set up a underlyign tile list thing that starts at white and changes 
+
+
+*user robot from java.awt import to help make mouse stay within boundaries
+
+*make a grid system so every x and y-vlaue of the mouse repersent a square then make a crosshair that follows the mouse.
+
+*to make the curve bascially think about solving the curve then imagining it snd seeing what squares it lies on and change them to a different color representing the line
+
+*y = y0 + x * tan(theta) - (g * x^2) /  (2 * v0^2 * cos(theta)^2)
+
+• y = Vertical height (the height of the object at distance x)
+• y0 = Initial height (starting height off the ground; use 0 if starting on the ground)
+• x = Horizontal distance (how far forward the object has traveled)
+• theta = Launch angle (the angle at which the object is launched; check if your tool uses degrees or radians)
+• g = Gravity (9.8 if using meters and seconds, or 32.2 if using feet and seconds)
+• v0 = Initial velocity (the starting speed of the object).
+
+
+
+
+
+--What To Do Next--
+*fine tune mouse positions, to do this make sure your terminal is the right size everytime, to do this find how many zoom outs for a maxed sized terminal and remeasure, and test for that size
+
+*make sure the bounderias include only the feild not out of bounds
+
+*make a grid system that uses the length based off pixels and length based off of tiles and same for width, then calculate what tile the mouse is on based off the tile grid system and mouse pixel position and rounding to the nearest tile based off how many pixels are in a tile.
+
+
+
+
+Done:
+made grid system
+to do:
+make crosshair
+make sure the corsshair start postion is correct
+import arrays
+
+
+
 
 
