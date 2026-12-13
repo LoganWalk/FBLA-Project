@@ -61,6 +61,9 @@ make sure the corsshair start postion is correct
 import arrays
 
 
+*have a inout thing to imput screen size so then I cam change the grid systme so it works for every computer screen size
+
+
 
 
 
